@@ -3,7 +3,7 @@
     .t{font-family:'Fira Code','JetBrains Mono',Consolas,'Courier New',monospace;font-size:15px;fill:#C9D1D9}
     .k{fill:#00FF41}.d{fill:#8B949E}.h{fill:#00FF41;font-weight:700}
     .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
-    .ln{opacity:0;animation:f .25s ease forwards}
+    .ln{animation:f .4s ease both}@keyframes f{from{opacity:0}to{opacity:1}}
   </style>
   <rect width="860" height="330" rx="10" fill="#0D1117"/>
   <rect width="860" height="34" rx="10" fill="#161B22"/><rect y="24" width="860" height="10" fill="#161B22"/>
