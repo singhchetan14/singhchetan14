@@ -1,9 +1,14 @@
-name: Generate Snake Animation
+name: Generate snake
 
 on:
   schedule:
-    - cron: "0 0 * * *"  # every day at midnight
+    - cron: "0 0 * * *"   # daily
   workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
 
 jobs:
   generate:
@@ -11,12 +16,13 @@ jobs:
     steps:
       - uses: Platane/snk@v3
         with:
-          github_user_name: chetan2061
+          github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
+            dist/snake-matrix.svg?color_snake=#00FF41&color_background=#0D1117&color_dots=#161B22,#0B3D1A,#0F6B2C,#14A23F,#00FF41
             dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
       - name: Push to the output branch
-        uses: crazy-max/ghaction-github-pages@v3
+        uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
           build_dir: dist
