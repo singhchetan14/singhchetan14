@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=2800&pause=900&color=00FF41&center=true&vCenter=true&width=860&height=50&lines=%24+whoami+%E2%86%92+Chetan+Singh;Cyber+Security+Student+%C2%B7+Bug+Bounty+Hunter;Breaking+web+apps%2C+ethically;Open+to+internships+and+jobs" alt="Chetan Singh, cyber security student" />
 
-<img src="./assets/terminal.svg" width="100%" alt="Player profile: Chetan Singh, final-year BSc (Hons) Cyber Security, Herald College, University of Wolverhampton" />
+<img src="./assets/player-card.svg" width="100%" alt="Player profile: Chetan Singh, final-year BSc (Hons) Cyber Security, Herald College, University of Wolverhampton" />
 
 </div>
 
