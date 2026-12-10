@@ -39,7 +39,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=singhchetan14&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&stroke=21262D&border_radius=10" width="100%" alt="Contribution streak" />
+<img src="https://streak-stats.demolab.com?user=singhchetan14&hide_border=true&background=0D1117&ring=00FF41&fire=00FF41&currStreakNum=00FF41&currStreakLabel=00FF41&sideNums=C9D1D9&sideLabels=C9D1D9&dates=8B949E&stroke=21262D&border_radius=10" width="560" alt="Contribution streak" />
 
 <img src="https://raw.githubusercontent.com/singhchetan14/singhchetan14/output/snake-matrix.svg" width="100%" alt="Snake eating the contribution graph" />
 
